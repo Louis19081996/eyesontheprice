@@ -3,15 +3,6 @@ import ReactMarkdown from 'react-markdown';
 const markdownContent = `
 # **Stock Market Analysis SaaS Tool for Indian Investors**
 
-## **SEO Title:**
-
-Comprehensive Stock Market Analysis SaaS Tool for Indian Investors, Sectors, Prices & News
-
-## **SEO Description:**
-
-Discover the ultimate Stock Market Analysis SaaS tool designed for Indian investors. Track stock prices, analyze market trends, explore sector insights, and stay updated with real-time financial news. Perfect for traders, analysts, and finance enthusiasts.
-
----
 
 ## **Introduction: Why a Stock Market Analysis SaaS Tool Matters**
 
